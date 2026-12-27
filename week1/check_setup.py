@@ -6,7 +6,7 @@ from config import require_api_key
 from config import ENV_PATH, settings
 
 MIN_PYTHON_VERSION = (3, 11)
-REQUIRED_PACKAGES = ['python-dotenv', 'groq']
+REQUIRED_PACKAGES = ['python-dotenv', 'groq', 'requests']
 
 def report(status, message):
     print(f'[{status}] {message}')
